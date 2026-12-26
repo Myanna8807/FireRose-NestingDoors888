@@ -11,6 +11,7 @@
 
 <meta charset="utf-8">
 <script src="./support.js"></script>
+<script src="./wallet-help.js"></script>
 </head>
 <body>
 <x-dc>
@@ -235,7 +236,7 @@ input,textarea{font-family:inherit}
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;align-items:end">
         <div style="display:flex;flex-direction:column;gap:10px">
-          <label for="price" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">DOOR #{{ openN }} PRICE (ETH)</label>
+          <label for="price" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">YOUR RESALE PRICE FOR DOOR #{{ openN }} (ETH)</label>
           <input id="price" type="number" min="0" step="0.01" value="{{ priceInput }}" onChange="{{ setPrice }}" style="height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:18px;font-weight:700;outline:none">
         </div>
         <div style="display:flex;flex-direction:column;gap:10px">
@@ -298,7 +299,7 @@ input,textarea{font-family:inherit}
       <div style="display:flex;flex-wrap:wrap;gap:18px;font-size:13px;font-weight:700">
         <a href="https://etherscan.io/nft/0x67eb3572b5039b7a32ed48c0e8beb434642e96c3/1" target="_blank" rel="noopener noreferrer">Genesis #1 on Etherscan ↗</a>
         <sc-if value="{{ doorsHref }}" hint-placeholder-val="{{ false }}"><a href="{{ doorsHref }}" target="_blank" rel="noopener noreferrer">Nesting Doors contract on Etherscan ↗</a></sc-if>
-        <a href="https://opensea.io/collection/lxfe888" target="_blank" rel="noopener noreferrer">LXFE collection on OpenSea ↗</a>
+        <a href="https://opensea.io/collection/fire-rose-portal" target="_blank" rel="noopener noreferrer">LXFE collection on OpenSea ↗</a>
       </div>
     </div>
 
@@ -615,6 +616,7 @@ input,textarea{font-family:inherit}
                 </span>
               </label>
               <input id="bArtFile" type="file" accept="image/*" onChange="{{ artFile }}" style="position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none">
+              <span style="font-size:13px;line-height:1.55;color:#eadfd0">Your picture above is a preview. To mint, it needs its own permanent link: upload it at <a href="https://pinata.cloud" target="_blank" rel="noopener noreferrer" style="color:#f6e3ba;text-decoration:underline">Pinata</a>, copy the link that has /ipfs/ in it, and paste it here.</span>
               <input type="url" aria-label="Artwork URL or IPFS link" placeholder="ipfs://…" value="{{ bArtUrl }}" onChange="{{ setBArtUrl }}" style="width:100%;box-sizing:border-box;height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit" style-focus="border-color:#f6e3ba;box-shadow:0 0 0 3px rgba(212,175,55,.18)">
             </div>
             <div style="position:relative;display:flex;flex-direction:column;gap:10px;min-width:0">
@@ -968,7 +970,7 @@ class Component extends DCLogic {
   async signer() {
     const eth = window.ethereum;
     const F = m => Object.assign(new Error(m), { friendly: true });
-    if (!eth) throw F('Open LXFE.io inside the MetaMask app (or install the MetaMask extension) to continue.');
+    if (!eth) { window.lxfeWalletHelp(); throw F('Open LXFE.io inside the MetaMask app (or install the MetaMask extension) to continue.'); }
     if (!this.state.wallet) await this.connectWallet();
     if (!this.state.wallet) throw F('Connect your wallet to continue.');
     const cid = await eth.request({ method: 'eth_chainId' });
@@ -1149,7 +1151,7 @@ class Component extends DCLogic {
   componentWillUnmount() { clearTimeout(this.drT); clearInterval(this.poll); document.removeEventListener('visibilitychange', this.onVis); this.stopAtm && this.stopAtm(); this.audio && this.audio.pause(); this.cardAudio && this.cardAudio.pause(); window.removeEventListener('keydown', this.onKey); clearTimeout(this.vt); try { document.documentElement.style.overflow = ''; } catch (e) {} }
   async connectWallet() {
     const eth = window.ethereum;
-    if (!eth) { const m = /iPhone|iPad|Android/i.test(navigator.userAgent); window.open(m ? 'https://metamask.app.link/dapp/' + location.host + location.pathname : 'https://metamask.io/download/', '_blank', 'noopener'); return; }
+    if (!eth) { window.lxfeWalletHelp(); return; }
     try {
       const acc = await eth.request({ method: 'eth_requestAccounts' });
       const chain = await eth.request({ method: 'eth_chainId' });
@@ -1267,7 +1269,7 @@ class Component extends DCLogic {
       const dn = i === 0 ? 0 : i + off;
       const st = i === 0 ? 'genesis' : dn < openN ? 'claimed' : dn === openN ? 'open' : 'sealed';
       const nm = i === 0 ? 'Outer Genesis Door' : 'Door #' + dn;
-      const kicker = st === 'genesis' ? 'GENESIS ' + ed + '/2 · ROOT TOKEN #' + ed : st === 'claimed' ? 'INSIDE ' + parent(dn).toUpperCase() + ' · CLAIMED' : st === 'open' ? (dn === 1 ? 'OPEN · BE THE FIRST TRAVELER' : 'OPEN NOW · ' + fx(p) + ' ETH') : 'SPAWNS WHEN #' + (dn - 1) + ' IS CLAIMED';
+      const kicker = st === 'genesis' ? 'GENESIS ' + ed + '/2 · ROOT TOKEN #' + ed : st === 'claimed' ? 'INSIDE ' + parent(dn).toUpperCase() + ' · CLAIMED' : st === 'open' ? (dn === 1 ? 'OPEN · BE THE FIRST TRAVELER' : 'OPEN NOW · CLAIM ' + this.feeText('').btn) : 'SPAWNS WHEN #' + (dn - 1) + ' IS CLAIMED';
       const action = st === 'genesis' ? 'OPEN THE SANCTUARY' : st === 'claimed' ? 'ENTER DOOR #' + dn + ' PAGE' : st === 'open' ? 'BUILD YOUR PAGE' : 'SEALED · ∞';
       doors['d' + i] = { name: nm, kicker, action, aria: (i < open ? 'Close ' : st === 'claimed' ? 'Enter ' : st === 'open' ? 'Build your page inside ' : 'Open ') + nm, tf: i < open ? 'rotateY(112deg)' : 'rotateY(0deg)', pe: i === open || i === open - 1 ? 'auto' : 'none', click: () => {
         if (i < open) { this.setState({ open: i }); return; }
@@ -1291,7 +1293,7 @@ class Component extends DCLogic {
     const ind = k => Math.min(16 + k * 18, 150);
     const base = [{ name: 'Genesis App · Edition ' + ed + ' of 2', where: 'Timeline root · Token #' + ed + ' · ' + gp, status: 'ANCHORED · FIRE ROSE →', statusColor: '#f6e3ba', indent: 16, go: () => { window.location.href = 'index.html'; } }];
     pages.forEach(x => base.push({ name: 'Door #' + x.n, where: 'Inside ' + parent(x.n) + ' · “' + x.title + '”', status: 'CLAIMED · LINEAGE ROYALTY ' + holders + '% · VIEW PAGE →', statusColor: '#9fd9c2', indent: ind(x.n), go: () => this.openPage(x.n) }));
-    base.push({ name: 'Door #' + openN, where: 'Nested inside ' + parent(openN), status: (openN === 1 ? 'OPEN · BE THE FIRST TRAVELER · ' : 'OPEN NOW · ') + fx(p) + ' ETH · BUILD YOUR PAGE & SPAWN DOOR #' + (openN + 1) + ' →', statusColor: '#f6e3ba', indent: ind(openN), open: true, go: () => this.openBuilder() });
+    base.push({ name: 'Door #' + openN, where: 'Nested inside ' + parent(openN), status: (openN === 1 ? 'OPEN · BE THE FIRST TRAVELER · CLAIM ' : 'OPEN NOW · CLAIM ') + this.feeText('').btn + ' · BUILD YOUR PAGE & SPAWN DOOR #' + (openN + 1) + ' →', statusColor: '#f6e3ba', indent: ind(openN), open: true, go: () => this.openBuilder() });
     for (let n = openN + 1; n < openN + 3 + extra; n++) base.push({ name: 'Door #' + n, where: n === openN + 1 ? 'Spawns inside Door #' + openN + ' when it is claimed' : 'Nested inside Door #' + (n - 1), status: n === openN + 1 ? 'SEALED' : 'FUTURE', statusColor: '#8f8399', indent: ind(n), dim: true });
     base.push({ name: '… ∞ Infinite Lineage', where: 'Every new door nests inside the last', status: 'NO CAP', statusColor: '#8f8399', indent: Math.min(ind(openN + 3 + extra), 162), dim: true });
     const chain = base.map(x => ({ ...x, go: x.go || (() => {}), role: x.go ? 'button' : 'listitem', cursor: x.go ? 'pointer' : 'default', indent: x.indent + 'px', bg: x.open ? 'linear-gradient(90deg,rgba(232,105,138,.16),rgba(212,175,55,.1))' : x.dim ? 'transparent' : 'rgba(22,10,42,.72)', border: x.open ? '1px solid #e8698a' : x.dim ? '1px dashed rgba(212,175,55,.25)' : '1px solid rgba(212,175,55,.3)', mark: x.open ? 'radial-gradient(circle at 40% 35%,#ffd1dc,#e8698a 50%,#b3192f)' : x.dim ? 'rgba(201,162,74,.35)' : 'linear-gradient(135deg,#f3e3b6,#b8902e)', markGlow: x.open ? '0 0 10px rgba(232,105,138,.8)' : 'none', statusColor: x.open ? '#ffd1dc' : x.statusColor }));
