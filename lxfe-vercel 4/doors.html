@@ -828,7 +828,7 @@ class Component extends DCLogic {
       if (s.bAudioSrc && !aud) return fail('Add an IPFS link for your audio too, or remove the audio file.');
       if (aud && !okLink(aud)) return fail('Your audio must be an IPFS link (ipfs://… or an https gateway link containing /ipfs/).');
       if ((s.bStory || '').length > 600) return fail('Keep your story under 600 characters. Every character is stored on Ethereum and adds to the gas cost.');
-      const pr = parseFloat(s.bPrice || s.price);
+      const pr = parseFloat(s.bPrice);
       if (isNaN(pr) || pr < 0) return fail('Enter a sale price in ETH, or 0 to list it later.');
       if (w && s.wallet && w.toLowerCase() !== s.wallet.toLowerCase()) return fail('Your door mints to the wallet that signs (' + s.wallet.slice(0, 6) + '…' + s.wallet.slice(-4) + '). Clear the wallet field or switch accounts in MetaMask.');
       const meta = { name: title, description: (s.bStory || '').trim(), image: art, external_url: 'https://lxfe.io', attributes: [{ trait_type: 'Universe', value: 'Genesis App ' + ed + ' of 2' }, { trait_type: 'Creator', value: name }, { trait_type: 'Timeline Root', value: 'Genesis Token #' + ed }] };
@@ -914,13 +914,21 @@ class Component extends DCLogic {
     }
     throw new Error('no Ethereum connection available');
   }
+  async readJson(uri) {
+    if (uri.startsWith('data:application/json;base64,')) return JSON.parse(decodeURIComponent(escape(atob(uri.slice(29)))));
+    if (uri.startsWith('data:application/json,')) return JSON.parse(decodeURIComponent(uri.slice(22)));
+    const stop = new AbortController();
+    let timer;
+    const late = new Promise((_, j) => { timer = setTimeout(() => { stop.abort(); j(new Error('timeout')); }, 8000); });
+    try { return await Promise.race([fetch(this.gw(uri), { signal: stop.signal }).then(r => r.json()), late]); }
+    finally { clearTimeout(timer); }
+  }
+  // Always returns the same plain shape, whatever a door stores.
   async readMeta(uri) {
-    try {
-      if (uri.startsWith('data:application/json;base64,')) return JSON.parse(decodeURIComponent(escape(atob(uri.slice(29)))));
-      if (uri.startsWith('data:application/json,')) return JSON.parse(decodeURIComponent(uri.slice(22)));
-      const r = await Promise.race([fetch(this.gw(uri)), new Promise((_, j) => setTimeout(() => j(new Error('timeout')), 8000))]);
-      return await r.json();
-    } catch (e) { return {}; }
+    const m = await this.readJson(uri).catch(() => null) || {};
+    const text = v => typeof v === 'string' ? v : typeof v === 'number' ? String(v) : '';
+    const list = Array.isArray(m.attributes) ? m.attributes : [];
+    return { name: text(m.name), description: text(m.description), image: text(m.image), animation_url: text(m.animation_url), attributes: list.filter(x => x && typeof x === 'object').map(x => ({ trait_type: text(x.trait_type), value: text(x.value) })) };
   }
   async loadChain() {
     const a = this.addr(); if (!a) return;
@@ -1252,7 +1260,8 @@ class Component extends DCLogic {
     const you = this.props.creatorPct ?? 70, holders = this.props.holdersPct ?? 15, vault = Math.max(0, 100 - you - holders);
     const gp = this.props.genesisPrice ?? '8.88 ETH';
     const fx = v => (Math.round(v * 10000) / 10000).toString();
-    const url = u => u ? 'url(' + JSON.stringify(u) + ')' : 'none';
+    // Escaped for CSS, so any picture address stays one address (uploads contain a semicolon).
+    const url = u => u ? 'url("' + String(u).replace(/["'\\();\n\r\f]/g, ch => '\\' + ch.charCodeAt(0).toString(16) + ' ') + '")' : 'none';
     const p = Math.max(0, parseFloat(price) || 0);
     const pages = this.pagesFor(ed), openN = this.openFor(ed);
     const parent = n => n <= 1 ? 'Genesis App ' + ed + '/2' : 'Door #' + (n - 1);
