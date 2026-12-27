@@ -10,6 +10,7 @@
 <link rel="icon" href="/rose-deep-red.png">
 
 <meta charset="utf-8">
+<script src="./worlds.js"></script>
 <script src="./support.js"></script>
 <script src="./wallet-help.js"></script>
 </head>
@@ -131,28 +132,28 @@ input,textarea{font-family:inherit}
               <span style="display:inline-block;font-size:9px;font-weight:700;letter-spacing:.1em;color:#1a072b;background:linear-gradient(135deg,#fff6d6,#d4af37);padding:4px 12px;border-radius:999px">{{ d0.action }}</span>
             </div>
           </div>
-          <div onClick="{{ d1.click }}" role="button" aria-label="{{ d1.aria }}" style="position:absolute;inset:9% 9% 2% 9%;border-radius:50% 50% 14px 14px / 34% 34% 14px 14px;z-index:9;background:url('dragon-door.jpg') center top / cover no-repeat;border:2px solid rgba(212,175,55,.85);transform-origin:right center;transform:{{ d1.tf }};transition:transform .9s cubic-bezier(.22,1,.36,1),filter .5s;cursor:pointer;pointer-events:{{ d1.pe }};box-shadow:-12px 0 30px rgba(0,0,0,.85),inset 0 0 20px rgba(0,0,0,.55);backface-visibility:hidden" style-hover="filter:brightness(1.08)">
+          <div onClick="{{ d1.click }}" role="button" aria-label="{{ d1.aria }}" style="position:absolute;inset:9% 9% 2% 9%;border-radius:50% 50% 14px 14px / 34% 34% 14px 14px;z-index:9;background:{{ d1.face }} center top / cover no-repeat;border:2px solid rgba(212,175,55,.85);transform-origin:right center;transform:{{ d1.tf }};transition:transform .9s cubic-bezier(.22,1,.36,1),filter .5s;cursor:pointer;pointer-events:{{ d1.pe }};box-shadow:-12px 0 30px rgba(0,0,0,.85),inset 0 0 20px rgba(0,0,0,.55);backface-visibility:hidden" style-hover="filter:brightness(1.08)">
             <div style="position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:82%;padding:10px 14px;border-radius:12px;background:rgba(20,8,36,.72);border:1px solid rgba(255,243,214,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;text-align:center;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.85)">
               <div style="font-size:9px;letter-spacing:.16em;color:#f5e29c;font-weight:700">{{ d1.kicker }}</div>
               <div style="font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:3px 0 5px">{{ d1.name }}</div>
               <span style="display:inline-block;font-size:9px;font-weight:700;letter-spacing:.1em;color:#1a072b;background:linear-gradient(135deg,#fff6d6,#d4af37);padding:4px 12px;border-radius:999px">{{ d1.action }}</span>
             </div>
           </div>
-          <div onClick="{{ d2.click }}" role="button" aria-label="{{ d2.aria }}" style="position:absolute;inset:17% 17% 4% 17%;border-radius:50% 50% 14px 14px / 34% 34% 14px 14px;z-index:8;background:url('dragon-door.jpg') center top / cover no-repeat;border:2px solid rgba(212,175,55,.85);transform-origin:right center;transform:{{ d2.tf }};transition:transform .9s cubic-bezier(.22,1,.36,1),filter .5s;cursor:pointer;pointer-events:{{ d2.pe }};box-shadow:-12px 0 30px rgba(0,0,0,.85),inset 0 0 20px rgba(0,0,0,.55);backface-visibility:hidden" style-hover="filter:brightness(1.08)">
+          <div onClick="{{ d2.click }}" role="button" aria-label="{{ d2.aria }}" style="position:absolute;inset:17% 17% 4% 17%;border-radius:50% 50% 14px 14px / 34% 34% 14px 14px;z-index:8;background:{{ d2.face }} center top / cover no-repeat;border:2px solid rgba(212,175,55,.85);transform-origin:right center;transform:{{ d2.tf }};transition:transform .9s cubic-bezier(.22,1,.36,1),filter .5s;cursor:pointer;pointer-events:{{ d2.pe }};box-shadow:-12px 0 30px rgba(0,0,0,.85),inset 0 0 20px rgba(0,0,0,.55);backface-visibility:hidden" style-hover="filter:brightness(1.08)">
             <div style="position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:82%;padding:10px 14px;border-radius:12px;background:rgba(20,8,36,.72);border:1px solid rgba(255,243,214,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;text-align:center;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.85)">
               <div style="font-size:9px;letter-spacing:.16em;color:#f5e29c;font-weight:700">{{ d2.kicker }}</div>
               <div style="font-family:'Cormorant Garamond',serif;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:3px 0 5px">{{ d2.name }}</div>
               <span style="display:inline-block;font-size:9px;font-weight:700;letter-spacing:.1em;color:#1a072b;background:linear-gradient(135deg,#fff6d6,#d4af37);padding:4px 12px;border-radius:999px">{{ d2.action }}</span>
             </div>
           </div>
-          <div onClick="{{ d3.click }}" role="button" aria-label="{{ d3.aria }}" style="position:absolute;inset:24% 24% 6% 24%;border-radius:50% 50% 14px 14px / 34% 34% 14px 14px;z-index:7;background:url('dragon-door.jpg') center top / cover no-repeat;border:2px solid rgba(212,175,55,.85);transform-origin:right center;transform:{{ d3.tf }};transition:transform .9s cubic-bezier(.22,1,.36,1),filter .5s;cursor:pointer;pointer-events:{{ d3.pe }};box-shadow:-12px 0 30px rgba(0,0,0,.85),inset 0 0 20px rgba(0,0,0,.55);backface-visibility:hidden" style-hover="filter:brightness(1.08)">
+          <div onClick="{{ d3.click }}" role="button" aria-label="{{ d3.aria }}" style="position:absolute;inset:24% 24% 6% 24%;border-radius:50% 50% 14px 14px / 34% 34% 14px 14px;z-index:7;background:{{ d3.face }} center top / cover no-repeat;border:2px solid rgba(212,175,55,.85);transform-origin:right center;transform:{{ d3.tf }};transition:transform .9s cubic-bezier(.22,1,.36,1),filter .5s;cursor:pointer;pointer-events:{{ d3.pe }};box-shadow:-12px 0 30px rgba(0,0,0,.85),inset 0 0 20px rgba(0,0,0,.55);backface-visibility:hidden" style-hover="filter:brightness(1.08)">
             <div style="position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:82%;padding:10px 14px;border-radius:12px;background:rgba(20,8,36,.72);border:1px solid rgba(255,243,214,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;text-align:center;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.85)">
               <div style="font-size:9px;letter-spacing:.16em;color:#f5e29c;font-weight:700">{{ d3.kicker }}</div>
               <div style="font-family:'Cormorant Garamond',serif;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:3px 0 5px">{{ d3.name }}</div>
               <span style="display:inline-block;font-size:8px;font-weight:700;letter-spacing:.1em;color:#1a072b;background:linear-gradient(135deg,#fff6d6,#d4af37);padding:4px 12px;border-radius:999px">{{ d3.action }}</span>
             </div>
           </div>
-          <div onClick="{{ d4.click }}" role="button" aria-label="{{ d4.aria }}" style="position:absolute;inset:30% 30% 8% 30%;border-radius:50% 50% 14px 14px / 34% 34% 14px 14px;z-index:6;background:url('dragon-door.jpg') center top / cover no-repeat;border:2px solid rgba(212,175,55,.85);transform-origin:right center;transform:{{ d4.tf }};transition:transform .9s cubic-bezier(.22,1,.36,1),filter .5s;cursor:pointer;pointer-events:{{ d4.pe }};box-shadow:-12px 0 30px rgba(0,0,0,.85),inset 0 0 20px rgba(0,0,0,.55);backface-visibility:hidden" style-hover="filter:brightness(1.08)">
+          <div onClick="{{ d4.click }}" role="button" aria-label="{{ d4.aria }}" style="position:absolute;inset:30% 30% 8% 30%;border-radius:50% 50% 14px 14px / 34% 34% 14px 14px;z-index:6;background:{{ d4.face }} center top / cover no-repeat;border:2px solid rgba(212,175,55,.85);transform-origin:right center;transform:{{ d4.tf }};transition:transform .9s cubic-bezier(.22,1,.36,1),filter .5s;cursor:pointer;pointer-events:{{ d4.pe }};box-shadow:-12px 0 30px rgba(0,0,0,.85),inset 0 0 20px rgba(0,0,0,.55);backface-visibility:hidden" style-hover="filter:brightness(1.08)">
             <div style="position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:82%;padding:10px 14px;border-radius:12px;background:rgba(20,8,36,.72);border:1px solid rgba(255,243,214,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;text-align:center;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.85)">
               <div style="font-size:9px;letter-spacing:.16em;color:#f5e29c;font-weight:700">{{ d4.kicker }}</div>
               <div style="font-family:'Cormorant Garamond',serif;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:3px 0 5px">{{ d4.name }}</div>
@@ -225,7 +226,7 @@ input,textarea{font-family:inherit}
       <div style="display:flex;flex-direction:column;gap:8px">
         <sc-for list="{{ chain }}" as="c" hint-placeholder-count="6">
           <div onClick="{{ c.go }}" role="{{ c.role }}" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding:11px 16px;padding-left:{{ c.indent }};border-radius:10px;background:{{ c.bg }};border:{{ c.border }};font-size:14px;cursor:{{ c.cursor }};transition:filter .2s" style-hover="filter:brightness(1.15)">
-            <span style="display:flex;align-items:center;gap:10px;color:#fff"><span style="width:8px;height:8px;flex:none;transform:rotate(45deg);background:{{ c.mark }};box-shadow:{{ c.markGlow }}"></span><strong>{{ c.name }}</strong> <span style="color:#d7c9b8;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px">{{ c.where }}</span></span>
+            <span style="display:flex;align-items:center;gap:10px;color:#fff"><span style="width:8px;height:8px;flex:none;transform:rotate(45deg);background:{{ c.mark }};box-shadow:{{ c.markGlow }}"></span><strong>{{ c.name }}</strong> <span style="color:#d7c9b8;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;min-width:0;overflow-wrap:anywhere">{{ c.where }}</span></span>
             <span style="font-size:11px;font-weight:700;letter-spacing:.1em;color:{{ c.statusColor }}">{{ c.status }}</span>
           </div>
         </sc-for>
@@ -237,7 +238,7 @@ input,textarea{font-family:inherit}
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;align-items:end">
         <div style="display:flex;flex-direction:column;gap:10px">
           <label for="price" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">YOUR RESALE PRICE FOR DOOR #{{ openN }} (ETH)</label>
-          <input id="price" type="number" min="0" step="0.01" value="{{ priceInput }}" onChange="{{ setPrice }}" style="height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:18px;font-weight:700;outline:none">
+          <input id="price" type="text" inputmode="decimal" autocomplete="off" value="{{ priceInput }}" onChange="{{ setPrice }}" style="height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:18px;font-weight:700;outline:none">
         </div>
         <div style="display:flex;flex-direction:column;gap:10px">
           <label for="inscr" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">YOUR DOOR TITLE &amp; STORY INSCRIPTION</label>
@@ -503,7 +504,7 @@ input,textarea{font-family:inherit}
 <sc-if value="{{ vOpen }}" hint-placeholder-val="{{ false }}">
   <div ref="{{ ovRef }}" role="dialog" aria-modal="true" aria-label="{{ vAria }}" style="position:fixed;inset:0;z-index:300;overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(180deg,#0c0519 0%,#1a0b33 35%,#2a1046 70%,#3a1650 100%);color:#fff;font-family:'Lato',sans-serif">
     <div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% -10%,rgba(255,240,215,.16),transparent 55%),radial-gradient(ellipse at 92% 100%,rgba(232,105,138,.16),transparent 50%),radial-gradient(ellipse at 0% 80%,rgba(212,175,55,.08),transparent 45%)"></div>
-    <div style="position:relative;max-width:1180px;margin:0 auto;padding:20px clamp(16px,4vw,40px) 90px;display:flex;flex-direction:column;gap:30px;animation:rise .45s ease both">
+    <div style="position:relative;max-width:1180px;margin:0 auto;padding:20px clamp(16px,4vw,40px) {{ viewPad }};display:flex;flex-direction:column;gap:30px;animation:rise .45s ease both">
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px">
         <button onClick="{{ closeView }}" style="border:1px solid transparent;background:linear-gradient(180deg,rgba(26,12,40,.85),rgba(14,6,24,.9)) padding-box,linear-gradient(180deg,#f3e3b6,#b8902e 45%,#7d5a14 52%,#e4c777) border-box;color:#f1dfae;box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 6px 16px rgba(0,0,0,.4);cursor:pointer;font-family:inherit;height:44px;padding:0 18px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.12em" style-hover="color:#fff8e6;background:linear-gradient(180deg,rgba(60,38,20,.9),rgba(30,16,30,.95)) padding-box,linear-gradient(180deg,#fff3cf,#d4af37 45%,#8c6712 52%,#f1dfae) border-box">← BACK TO THE NESTING DOORS TUNNEL</button>
         <nav aria-label="Door lineage" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px">
@@ -516,13 +517,7 @@ input,textarea{font-family:inherit}
       <sc-if value="{{ flash }}" hint-placeholder-val="{{ false }}">
         <div role="status" style="display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:14px;border:1px solid #7fd4b4;background:rgba(20,60,50,.35);color:#eafff6;font-size:14px;line-height:1.5"><span style="width:8px;height:8px;flex:none;transform:rotate(45deg);background:#7fd4b4;box-shadow:0 0 10px #7fd4b4"></span>{{ flash }}</div>
       </sc-if>
-      <sc-if value="{{ txOn }}" hint-placeholder-val="{{ false }}">
-        <div role="status" aria-live="polite" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:14px 18px;border-radius:14px;border:1px solid {{ txBorder }};background:{{ txBg }};color:#fff;font-size:14px;line-height:1.5">
-          <span style="flex:1;min-width:200px">{{ txMsg }}</span>
-          <sc-if value="{{ txHref }}" hint-placeholder-val="{{ false }}"><a href="{{ txHref }}" target="_blank" rel="noopener noreferrer" style="font-size:13px;font-weight:700">View on Etherscan ↗</a></sc-if>
-          <button onClick="{{ txClose }}" aria-label="Dismiss" style="width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:16px;cursor:pointer;font-family:inherit">×</button>
-        </div>
-      </sc-if>
+      <sc-if value="{{ classic }}" hint-placeholder-val="{{ true }}">
       <div style="display:flex;flex-wrap:wrap;gap:clamp(22px,3.5vw,48px);align-items:flex-start">
         <div style="flex:1.15 1 380px;display:flex;flex-direction:column;gap:22px;min-width:0">
           <sc-if value="{{ isViewer }}" hint-placeholder-val="{{ false }}">
@@ -536,18 +531,18 @@ input,textarea{font-family:inherit}
               <span style="width:44px;height:44px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cinzel',serif;font-weight:700;font-size:18px;color:#160728;background:linear-gradient(135deg,#FFF3C4,#D4AF37 55%,#9A7418);box-shadow:0 0 0 2px #1a0b33,0 0 0 3px #e8698a">{{ pgInitial }}</span>
               <div style="display:flex;flex-direction:column;gap:2px;min-width:0">
                 <span style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">CREATOR</span>
-                <span style="font-size:17px;font-weight:700;color:#fff">{{ pgCreator }}</span>
+                <span style="font-size:17px;font-weight:700;color:#fff;overflow-wrap:anywhere">{{ pgCreator }}</span>
                 <span style="font-family:ui-monospace,monospace;font-size:12px;color:#d7c9b8">{{ pgWallet }}</span>
               </div>
             </div>
             <div style="display:flex;flex-direction:column;gap:8px">
               <span style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">STORY · FREQUENCY INSCRIPTION</span>
-              <p style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(20px,2vw,24px);line-height:1.5;color:#f3ead9;text-wrap:pretty;white-space:pre-line">{{ pgStory }}</p>
+              <p style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(20px,2vw,24px);line-height:1.5;color:#f3ead9;text-wrap:pretty;white-space:pre-line;overflow-wrap:anywhere">{{ pgStory }}</p>
             </div>
             <div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 28px;padding:18px 20px;border-radius:16px;border:1px solid transparent;background:linear-gradient(180deg,rgba(30,14,50,.86),rgba(16,7,30,.92)) padding-box,linear-gradient(90deg,#b8902e,#e8698a,#b8902e) border-box">
               <div style="display:flex;flex-direction:column;gap:4px">
                 <span style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">PRICE</span>
-                <span style="font-family:'Cormorant Garamond',serif;font-weight:600;font-size:46px;letter-spacing:.04em;line-height:1;background:linear-gradient(180deg,#FFFFFF 0%,#F5E6C8 55%,#D4AF37 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent">{{ pgPrice }}</span>
+                <span style="font-family:'Cormorant Garamond',serif;font-weight:600;font-size:46px;letter-spacing:.04em;line-height:1;overflow-wrap:anywhere;min-width:0;background:linear-gradient(180deg,#FFFFFF 0%,#F5E6C8 55%,#D4AF37 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent">{{ pgPrice }}</span>
               </div>
               <span style="flex:1;min-width:220px;font-size:12px;line-height:1.7;color:#d7c9b8">{{ pgSplit }}</span>
             </div>
@@ -559,7 +554,7 @@ input,textarea{font-family:inherit}
               <div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;padding:16px 18px;border-radius:14px;border:1px solid rgba(212,175,55,.45);background:rgba(10,4,20,.5)">
                 <div style="display:flex;flex-direction:column;gap:8px;flex:1;min-width:180px">
                   <label for="listP" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">YOU OWN THIS DOOR · SALE PRICE (ETH)</label>
-                  <input id="listP" type="number" min="0" step="0.01" placeholder="e.g. 0.88" value="{{ listP }}" onChange="{{ setListP }}" style="width:100%;box-sizing:border-box;height:48px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit">
+                  <input id="listP" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 0.88" value="{{ listP }}" onChange="{{ setListP }}" style="width:100%;box-sizing:border-box;height:48px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit">
                 </div>
                 <button onClick="{{ doList }}" style="height:48px;padding:0 18px;border-radius:12px;border:1px solid #d4af37;background:rgba(22,10,42,.78);color:#f1dfae;font-size:12px;font-weight:700;letter-spacing:.12em;cursor:pointer;font-family:inherit" style-hover="background:rgba(212,175,55,.16);color:#fff8e6">{{ listLabel }}</button>
                 <sc-if value="{{ canUnlist }}" hint-placeholder-val="{{ false }}"><button onClick="{{ doUnlist }}" style="height:48px;padding:0 18px;border-radius:12px;border:1px solid #d4af37;background:rgba(22,10,42,.78);color:#f1dfae;font-size:12px;font-weight:700;letter-spacing:.12em;cursor:pointer;font-family:inherit" style-hover="background:rgba(212,175,55,.16);color:#fff8e6">UNLIST</button></sc-if>
@@ -569,6 +564,7 @@ input,textarea{font-family:inherit}
               <div style="display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13px;font-weight:700">
                 <a href="{{ pgTokenHref }}" target="_blank" rel="noopener noreferrer">Token on Etherscan ↗</a>
                 <a href="{{ pgOpenseaHref }}" target="_blank" rel="noopener noreferrer">View on OpenSea ↗</a>
+                <a href="{{ pgLinkHref }}" onClick="{{ copyLink }}" aria-live="polite">{{ pgLinkLabel }}</a>
                 <a href="{{ pgReportHref }}">Report this door →</a>
               </div>
             </sc-if>
@@ -589,7 +585,7 @@ input,textarea{font-family:inherit}
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px">
               <div style="position:relative;display:flex;flex-direction:column;gap:10px;min-width:0">
                 <label for="bName" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">CREATOR NAME</label>
-                <input id="bName" type="text" placeholder="Your artist name" value="{{ bName }}" onChange="{{ setBName }}" style="width:100%;box-sizing:border-box;height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit" style-focus="border-color:#f6e3ba;box-shadow:0 0 0 3px rgba(212,175,55,.18)">
+                <input id="bName" type="text" maxlength="60" placeholder="Your artist name" value="{{ bName }}" onChange="{{ setBName }}" style="width:100%;box-sizing:border-box;height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit" style-focus="border-color:#f6e3ba;box-shadow:0 0 0 3px rgba(212,175,55,.18)">
               </div>
               <div style="position:relative;display:flex;flex-direction:column;gap:10px;min-width:0">
                 <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
@@ -601,7 +597,7 @@ input,textarea{font-family:inherit}
             </div>
             <div style="position:relative;display:flex;flex-direction:column;gap:10px;min-width:0">
               <label for="bTitle" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">INNER NFT TITLE</label>
-              <input id="bTitle" type="text" placeholder="e.g. Sovereign Echo #003" value="{{ bTitle }}" onChange="{{ setBTitle }}" style="width:100%;box-sizing:border-box;height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit" style-focus="border-color:#f6e3ba;box-shadow:0 0 0 3px rgba(212,175,55,.18)">
+              <input id="bTitle" type="text" maxlength="120" placeholder="e.g. Sovereign Echo #003" value="{{ bTitle }}" onChange="{{ setBTitle }}" style="width:100%;box-sizing:border-box;height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit" style-focus="border-color:#f6e3ba;box-shadow:0 0 0 3px rgba(212,175,55,.18)">
             </div>
             <div style="position:relative;display:flex;flex-direction:column;gap:10px;min-width:0">
               <label for="bStory" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">STORY · FREQUENCY INSCRIPTION</label>
@@ -621,7 +617,7 @@ input,textarea{font-family:inherit}
               <input type="url" aria-label="Artwork URL or IPFS link" placeholder="ipfs://…" value="{{ bArtUrl }}" onChange="{{ setBArtUrl }}" style="width:100%;box-sizing:border-box;height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit" style-focus="border-color:#f6e3ba;box-shadow:0 0 0 3px rgba(212,175,55,.18)">
             </div>
             <div style="position:relative;display:flex;flex-direction:column;gap:10px;min-width:0">
-              <span style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">30-SECOND AUDIO TRACK · .MP3 / .WAV PREVIEW + IPFS LINK (REQUIRED TO MINT)</span>
+              <span style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">30-SECOND AUDIO TRACK · OPTIONAL · .MP3 / .WAV PREVIEW + IPFS LINK</span>
               <label for="bAudioFile" style="display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:12px;border:1.5px dashed rgba(212,175,55,.55);background:rgba(10,4,20,.4);cursor:pointer" style-hover="background:rgba(212,175,55,.08)">
                 <span style="width:42px;height:42px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:17px;color:#160728;background:linear-gradient(135deg,#FFF3C4,#D4AF37 55%,#9A7418)">♪</span>
                 <span style="display:flex;flex-direction:column;gap:3px;min-width:0">
@@ -630,11 +626,13 @@ input,textarea{font-family:inherit}
                 </span>
               </label>
               <input id="bAudioFile" type="file" accept="audio/*,.mp3,.wav" onChange="{{ audioFile }}" style="position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none">
+              <sc-if value="{{ audioChosen }}" hint-placeholder-val="{{ false }}"><button onClick="{{ audioRemove }}" style="align-self:flex-start;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(212,175,55,.55);background:transparent;color:#f1dfae;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">Remove this sound</button></sc-if>
               <input type="url" aria-label="Audio URL or IPFS link" placeholder="ipfs://… (.mp3 / .wav)" value="{{ bAudioUrl }}" onChange="{{ setBAudioUrl }}" style="width:100%;box-sizing:border-box;height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit" style-focus="border-color:#f6e3ba;box-shadow:0 0 0 3px rgba(212,175,55,.18)">
             </div>
+            {{ worldForm }}
             <div style="display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:16px;border:1px solid rgba(212,175,55,.4);background:rgba(10,4,20,.5)">
               <label for="bPrice" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#e2c16b">SALE PRICE (ETH) · 0 TO LIST LATER</label>
-              <input id="bPrice" type="number" min="0" step="0.01" value="{{ bPrice }}" onChange="{{ setBPrice }}" style="width:100%;box-sizing:border-box;height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit" style-focus="border-color:#f6e3ba;box-shadow:0 0 0 3px rgba(212,175,55,.18)">
+              <input id="bPrice" type="text" inputmode="decimal" autocomplete="off" value="{{ bPrice }}" onChange="{{ setBPrice }}" style="width:100%;box-sizing:border-box;height:50px;padding:0 14px;border-radius:10px;border:1px solid rgba(212,175,55,.55);background:rgba(0,0,0,.4);color:#fff;font-size:15px;outline:none;font-family:inherit" style-focus="border-color:#f6e3ba;box-shadow:0 0 0 3px rgba(212,175,55,.18)">
               {{ splitBar }}
               <sc-for list="{{ bRows }}" as="r" hint-placeholder-count="3">
                 <div style="display:flex;justify-content:space-between;gap:12px;font-size:13px">
@@ -650,6 +648,8 @@ input,textarea{font-family:inherit}
           </sc-if>
         </div>
         <div style="flex:.85 1 300px;max-width:460px;margin:0 auto;position:sticky;top:20px;display:flex;flex-direction:column;gap:12px;min-width:0">
+          {{ worldPreview }}
+          <sc-if value="{{ classicCard }}" hint-placeholder-val="{{ true }}">
           <div style="border-radius:22px;padding:14px;border:1px solid transparent;background:linear-gradient(180deg,rgba(30,14,50,.94),rgba(12,5,24,.97)) padding-box,linear-gradient(180deg,#f3e3b6,#b8902e 30%,#e8698a 50%,#b8902e 70%,#7d5a14) border-box;box-shadow:0 34px 80px -30px rgba(0,0,0,.95),0 0 40px rgba(232,105,138,.12)">
             <div style="position:relative;aspect-ratio:1/1;border-radius:14px;overflow:hidden;background-color:#120726;background-image:{{ cardArtBg }};background-size:cover;background-position:center;box-shadow:inset 0 0 0 1px rgba(255,243,214,.25)">
               <sc-if value="{{ cardNoArt }}" hint-placeholder-val="{{ true }}">
@@ -666,7 +666,7 @@ input,textarea{font-family:inherit}
             <div style="display:flex;flex-direction:column;gap:14px;padding:16px 6px 6px">
               <div style="display:flex;flex-direction:column;gap:4px">
                 <span style="font-family:'Cormorant Garamond',serif;font-weight:600;font-size:28px;line-height:1.1;color:#fff;overflow-wrap:anywhere">{{ cardTitle }}</span>
-                <span style="font-size:13px;color:#d7c9b8">{{ cardBy }}</span>
+                <span style="font-size:13px;color:#d7c9b8;overflow-wrap:anywhere">{{ cardBy }}</span>
               </div>
               <div style="display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.35);border:1px solid rgba(212,175,55,.3)">
                 <button onClick="{{ cardPlay }}" aria-label="{{ cardPlayAria }}" style="width:44px;height:44px;flex:none;border-radius:50%;border:1px solid #f1dfae;background:linear-gradient(135deg,#FFF3C4 0%,#D4AF37 55%,#9A7418 100%);color:#160728;font-size:14px;font-weight:900;cursor:{{ cardPlayCursor }};opacity:{{ cardPlayOpacity }};display:flex;align-items:center;justify-content:center;box-shadow:0 0 16px rgba(212,175,55,.35)">{{ cardGlyph }}</button>
@@ -684,10 +684,12 @@ input,textarea{font-family:inherit}
               </div>
             </div>
           </div>
+          </sc-if>
           <span style="text-align:center;font-size:11px;font-weight:700;letter-spacing:.2em;color:#e2c16b">{{ cardCaption }}</span>
         </div>
       </div>
-      <sc-if value="{{ isViewer }}" hint-placeholder-val="{{ false }}">
+      </sc-if>
+      <sc-if value="{{ classicViewer }}" hint-placeholder-val="{{ false }}">
         <div style="display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center;padding-top:8px">
         <div aria-hidden="true" style="display:flex;align-items:center;justify-content:center;gap:14px;width:min(420px,70vw);margin:0 auto">
           <span style="flex:1;height:1px;background:linear-gradient(90deg,transparent,#c9a24a 40%,#f3e3b6)"></span>
@@ -722,10 +724,18 @@ input,textarea{font-family:inherit}
               <span style="display:inline-block;font-size:9px;font-weight:700;letter-spacing:.1em;color:#1a072b;background:linear-gradient(135deg,#fff6d6,#d4af37);padding:4px 12px;border-radius:999px">{{ nextAction }}</span>
             </div>
           </div>
-          <span style="max-width:480px;font-size:13px;line-height:1.6;color:#d7c9b8;text-wrap:pretty">{{ nextCaption }}</span>
+          <span style="max-width:480px;font-size:13px;line-height:1.6;color:#d7c9b8;text-wrap:pretty;overflow-wrap:anywhere;width:100%">{{ nextCaption }}</span>
         </div>
       </sc-if>
     </div>
+    {{ worldEl }}
+      <sc-if value="{{ txOn }}" hint-placeholder-val="{{ false }}">
+        <div role="status" aria-live="polite" style="position:sticky;z-index:20;bottom:calc(12px + env(safe-area-inset-bottom,0px));width:min(760px,calc(100% - 24px));margin:12px auto;overflow-wrap:anywhere;box-sizing:border-box;box-shadow:0 14px 40px rgba(0,0,0,.6);display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:14px 18px;border-radius:14px;border:1px solid {{ txBorder }};background:linear-gradient({{ txBg }},{{ txBg }}),#160728;color:#fff;font-size:14px;line-height:1.5">
+          <span style="flex:1;min-width:200px">{{ txMsg }}</span>
+          <sc-if value="{{ txHref }}" hint-placeholder-val="{{ false }}"><a href="{{ txHref }}" target="_blank" rel="noopener noreferrer" style="font-size:13px;font-weight:700">View on Etherscan ↗</a></sc-if>
+          <button onClick="{{ txClose }}" aria-label="Dismiss" style="width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:16px;cursor:pointer;font-family:inherit">×</button>
+        </div>
+      </sc-if>
   </div>
 </sc-if>
 </x-dc>
@@ -740,6 +750,10 @@ class Component extends DCLogic {
     this.poll = setInterval(() => { if (this.addr() && !this.state.txBusy && document.visibilityState === 'visible') this.loadChain(); }, 30000);
     this.onVis = () => { if (document.visibilityState === 'visible' && this.addr() && !this.state.txBusy) this.loadChain(); };
     document.addEventListener('visibilitychange', this.onVis);
+    this.onHash = () => { const h = location.hash.match(/^#genesis-([12])-door-(\d{1,9})$/); if (h) { this.want = { ed: Number(h[1]), n: Number(h[2]) }; this.openWanted(); } else if (!location.hash && this.state.view && this.state.view.kind === 'page') this.setView(null); };
+    this.onSize = () => { if (this.state.view && this.state.view.kind === 'build') this.setState({}); };
+    window.addEventListener('resize', this.onSize);
+    window.addEventListener('hashchange', this.onHash); this.onHash();
     if (/^#collect-genesis-[12]$/.test(location.hash)) {
       const u = Number(location.hash.slice(-1));
       this.setState({ ed: u });
@@ -754,13 +768,21 @@ class Component extends DCLogic {
   ovRef = el => { this.ov = el; };
   gw(u) { u = (u || '').trim(); if (!u) return ''; if (/^ipfs:\/\//i.test(u)) return 'https://ipfs.io/ipfs/' + u.replace(/^ipfs:\/\/(ipfs\/)?/i, ''); return u; }
   pagesFor(ed) {
-    if (this.addr()) { const hs = this.hiddenSet(); return (((this.state.chainPages || {})[ed]) || []).map(x => hs.has(ed + ':' + x.n) ? { ...x, hidden: true, title: 'Hidden door', story: 'This door was reported and hidden on LXFE.io after review. It still exists on Ethereum, which no one can alter.', artUrl: '', audioUrl: '' } : x); }
+    if (this.addr()) { const hs = this.hiddenSet(); return (((this.state.chainPages || {})[ed]) || []).map(x => hs.has(ed + ':' + x.n) ? { ...x, hidden: true, title: 'Hidden door', story: 'This door was reported and hidden on LXFE.io after review. It still exists on Ethereum, which no one can alter.', artUrl: '', audioUrl: '', world: null } : x); }
     const pub = (((this.state.pub || {})[ed]) || []).slice().sort((a, b) => a.n - b.n);
     return pub;
   }
+  doorHash(ed, n) { return '#genesis-' + ed + '-door-' + n; }
+  openWanted() {
+    const w = this.want, pages = w && (this.state.chainPages || {})[w.ed];
+    if (!pages) return;
+    this.want = null;
+    if (pages.some(x => x.n === w.n)) this.setState({ ed: w.ed, inWorld: false }, () => this.openPage(w.n));
+  }
   setView(v, flash) {
-    this.stopCard(); clearTimeout(this.vt);
-    this.setState({ view: v, flash: flash || '', bErr: '' });
+    this.stopCard(); clearTimeout(this.vt); this.want = null;
+    if (this.addr()) try { history.replaceState(history.state, '', v && v.kind === 'page' ? this.doorHash(this.state.ed, v.n) : location.pathname + location.search); } catch (e) {}
+    this.setState({ view: v, flash: flash || '', bErr: '', inWorld: false, linkCopied: false, tx: this.state.txBusy ? this.state.tx : null });
     try { document.documentElement.style.overflow = v ? 'hidden' : ''; } catch (e) {}
     setTimeout(() => { if (this.ov) this.ov.scrollTop = 0; }, 0);
   }
@@ -768,9 +790,9 @@ class Component extends DCLogic {
   openExample() { this.setView({ kind: 'example' }); }
   examplePage() { return { n: 1, title: 'The First Light', creator: 'Example Creator', wallet: '', story: 'When the cosmic egg cracked open, the first traveler stepped through and left this light behind: a 30-second frequency, a story inscribed in gold, and a door that opens into everything that follows. This is an example of how your page will live inside the tunnel.', artUrl: '', audioUrl: 'fire-rose.mp3', price: '0.88', example: true }; }
   openBuilder() {
-    const s = this.state, l = (s.fLink || '').trim();
+    const s = this.state, l = (s.fLink || '').trim(), t = (s.fTitle || '').trim(), long = t.length > 120;
     const isImg = /\.(png|jpe?g|webp|gif)(\?|$)/i.test(l), isAud = /\.(mp3|wav|m4a|ogg)(\?|$)/i.test(l);
-    this.setState({ bTitle: s.bTitle || s.fTitle || '', bStory: s.bStory || s.fLore || '', bArtUrl: s.bArtUrl || (isImg ? l : ''), bAudioUrl: s.bAudioUrl || (isAud ? l : ''), bPrice: s.bPrice || s.price || '0.88', bWallet: s.bWallet || s.wallet || '' });
+    this.setState({ bTitle: s.bTitle || (long ? '' : t), bStory: s.bStory || s.fLore || (long ? t : ''), bArtUrl: s.bArtUrl || (isImg ? l : ''), bAudioUrl: s.bAudioUrl || (isAud ? l : ''), bPrice: s.bPrice || s.price || '0.88', bWallet: s.bWallet || s.wallet || '' });
     this.setView({ kind: 'build' });
   }
   goDoor(n) {
@@ -823,16 +845,20 @@ class Component extends DCLogic {
       if (s.chainState === 'wrong') return fail('Minting turns on once the SovereignDoors v2 contract address is set.');
       if (!name) return fail('Add your creator name.');
       if (!title) return fail('Give your inner NFT a title.');
-      const art = (s.bArtUrl || '').trim(), aud = (s.bAudioUrl || '').trim(), okLink = u => /^ipfs:\/\/\S+$/i.test(u) || /^https:\/\/\S+\/ipfs\/\S+$/i.test(u);
+      if (name.length > 60 || title.length > 120) return fail('Keep your name under 60 characters and the title under 120. Longer words can go in the story.');
+      const art = (s.bArtUrl || '').trim(), aud = (s.bAudioUrl || '').trim(), okLink = window.LxfeWorlds.isIpfs;
       if (!okLink(art)) return fail('Artwork must be an IPFS link (ipfs://… or an https gateway link containing /ipfs/) so its provenance is permanent. Pinata offers free IPFS uploads.');
       if (s.bAudioSrc && !aud) return fail('Add an IPFS link for your audio too, or remove the audio file.');
       if (aud && !okLink(aud)) return fail('Your audio must be an IPFS link (ipfs://… or an https gateway link containing /ipfs/).');
       if ((s.bStory || '').length > 600) return fail('Keep your story under 600 characters. Every character is stored on Ethereum and adds to the gas cost.');
-      const pr = parseFloat(s.bPrice);
-      if (isNaN(pr) || pr < 0) return fail('Enter a sale price in ETH, or 0 to list it later.');
+      const pr = this.ethText(s.bPrice);
+      if (!pr) return fail('Enter a sale price in ETH, such as 0.5 or 1500, or 0 to list it later. Leave out thousands separators.');
       if (w && s.wallet && w.toLowerCase() !== s.wallet.toLowerCase()) return fail('Your door mints to the wallet that signs (' + s.wallet.slice(0, 6) + '…' + s.wallet.slice(-4) + '). Clear the wallet field or switch accounts in MetaMask.');
-      const meta = { name: title, description: (s.bStory || '').trim(), image: art, external_url: 'https://lxfe.io', attributes: [{ trait_type: 'Universe', value: 'Genesis App ' + ed + ' of 2' }, { trait_type: 'Creator', value: name }, { trait_type: 'Timeline Root', value: 'Genesis Token #' + ed }] };
+      const meta = { name: title, description: (s.bStory || '').trim(), image: art, external_url: 'https://lxfe.io/doors' + this.doorHash(ed, n), attributes: [{ trait_type: 'Universe', value: 'Genesis App ' + ed + ' of 2' }, { trait_type: 'Creator', value: name }, { trait_type: 'Timeline Root', value: 'Genesis Token #' + ed }] };
       if (aud) meta.animation_url = aud;
+      const world = window.LxfeWorlds.draft(s.bw);
+      if (world.error) return fail(world.error);
+      if (world.data) meta.properties = { world: world.data };
       const uri = 'data:application/json;base64,' + btoa(unescape(encodeURIComponent(JSON.stringify(meta))));
       this.setState({ bErr: '' });
       const F = m => Object.assign(new Error(m), { friendly: true });
@@ -840,20 +866,20 @@ class Component extends DCLogic {
         const cur = Number(await c.nextDoor(ed));
         if (cur !== n) throw F('Door #' + n + ' was just claimed by someone else. Door #' + cur + ' is open now. Your details are still here, so press Mint again to claim it. Nothing was charged.');
         const fee = await c.claimFee();
-        return c.claimDoor(ed, n, uri, pr > 0 ? E.parseEther(String(pr)) : 0n, { value: fee });
+        return c.claimDoor(ed, n, uri, E.parseEther(pr), { value: fee });
       }, (hash, rc, E) => {
         let dn = n;
         try { const I = new E.Interface(this.ABI); for (const l of (rc && rc.logs) || []) { try { const ev = I.parseLog(l); if (ev && ev.name === 'DoorClaimed') dn = Number(ev.args[1]); } catch (e) {} } } catch (e) {}
-        this.setState({ bName: '', bTitle: '', bStory: '', bArtUrl: '', bArtData: '', bArtName: '', bAudioUrl: '', bAudioData: '', bAudioSrc: '', bAudioName: '', bAudioPersist: false, bPrice: '', fTitle: '', fLore: '', fLink: '' });
+        this.setState({ bName: '', bTitle: '', bStory: '', bArtUrl: '', bArtData: '', bArtName: '', bAudioUrl: '', bAudioData: '', bAudioSrc: '', bAudioName: '', bAudioPersist: false, bPrice: '', fTitle: '', fLore: '', fLink: '', bw: null });
         this.setView({ kind: 'page', n: dn });
-        this.setState({ tx: { kind: 'ok', msg: 'Door #' + dn + ' is minted on Ethereum' + (pr > 0 ? ' and listed at ' + pr + ' ETH' : '') + '. Door #' + (dn + 1) + ' is now open inside it.', hash } });
+        this.setState({ tx: { kind: 'ok', msg: 'Door #' + dn + ' is minted on Ethereum' + (Number(pr) > 0 ? ' and listed at ' + pr + ' ETH' : '') + '. Door #' + (dn + 1) + ' is now open inside it.', hash } });
       });
     }
     if (!name) return fail('Add your creator name.');
     if (!/^0x[a-fA-F0-9]{40}$/.test(w)) return fail('Add a valid wallet address: 0x followed by 40 characters.');
     if (!title) return fail('Give your inner NFT a title.');
     if (!(s.bArtData || s.bArtUrl)) return fail('Add your artwork: upload an image or paste a URL / IPFS link.');
-    const pr = parseFloat(s.bPrice); const price = String(isNaN(pr) || pr < 0 ? 0.88 : Math.round(pr * 10000) / 10000);
+    const pr = parseFloat(this.ethText(s.bPrice)); const price = String(isNaN(pr) || pr < 0 ? 0.88 : Math.round(pr * 10000) / 10000);
     let sig = null, signer = null;
     if (window.ethereum && s.wallet) {
       this.setState({ busy: true, bErr: '' });
@@ -914,21 +940,39 @@ class Component extends DCLogic {
     }
     throw new Error('no Ethereum connection available');
   }
+  // Details come from the token itself or from IPFS. No other address is contacted for a visitor.
   async readJson(uri) {
     if (uri.startsWith('data:application/json;base64,')) return JSON.parse(decodeURIComponent(escape(atob(uri.slice(29)))));
     if (uri.startsWith('data:application/json,')) return JSON.parse(decodeURIComponent(uri.slice(22)));
-    const stop = new AbortController();
-    let timer;
-    const late = new Promise((_, j) => { timer = setTimeout(() => { stop.abort(); j(new Error('timeout')); }, 8000); });
-    try { return await Promise.race([fetch(this.gw(uri), { signal: stop.signal }).then(r => r.json()), late]); }
-    finally { clearTimeout(timer); }
+    const file = window.LxfeWorlds.ipfs(uri);
+    if (!file) throw new Error('not on IPFS');
+    return JSON.parse(new TextDecoder().decode(await window.LxfeWorlds.download(file, 5e5, 8000)));
   }
-  // Always returns the same plain shape, whatever a door stores.
+  // Always returns the same plain, short shape, whatever a door stores.
   async readMeta(uri) {
-    const m = await this.readJson(uri).catch(() => null) || {};
-    const text = v => typeof v === 'string' ? v : typeof v === 'number' ? String(v) : '';
-    const list = Array.isArray(m.attributes) ? m.attributes : [];
-    return { name: text(m.name), description: text(m.description), image: text(m.image), animation_url: text(m.animation_url), attributes: list.filter(x => x && typeof x === 'object').map(x => ({ trait_type: text(x.trait_type), value: text(x.value) })) };
+    const m = await this.readJson(uri) || {};
+    const text = (v, max) => (typeof v === 'string' ? v : typeof v === 'number' ? String(v) : '').slice(0, max).replace(/[\ud800-\udbff][\udc00-\udfff]|[\ud800-\udfff]/g, c => c.length === 2 ? c : '\ufffd').replace(/[\u202a-\u202e\u2066-\u2069]/g, '');
+    const line = (v, max) => { const t = text(v, max).replace(/\s+/g, ' ').trim(); return t.replace(/[\s\p{C}\u115f\u1160\u2800\u3164\uffa0]/gu, '') ? t : ''; };
+    const link = v => typeof v === 'string' && v.length <= (v.startsWith('data:') ? 2e5 : 2000) ? v : '';
+    const list = (Array.isArray(m.attributes) ? m.attributes : []).slice(0, 50).filter(x => x && typeof x === 'object');
+    return { name: line(m.name, 200), description: text(m.description, 5000), image: link(m.image), animation_url: link(m.animation_url), creator: line((list.find(x => x.trait_type === 'Creator') || {}).value, 60), world: window.LxfeWorlds.read(m) };
+  }
+  // What a door stores never changes, so each is read once and remembered. A slow one fills in when it arrives, and one
+  // that can't be read is tried again with longer and longer pauses.
+  metas = new Map();
+  tries = new Map();
+  learn(uri) {
+    const pause = ((this.tries.get(uri) || {}).pause || 5e3) * 4;
+    this.tries.set(uri, { next: Infinity, pause });
+    return this.readMeta(uri).then(m => {
+      this.metas.set(uri, m);
+      const p = this.state.chainPages;
+      if (p && [1, 2].some(u => p[u].some(x => x.uri === uri))) this.setState({ chainPages: { 1: p[1].map(x => x.uri === uri ? this.dress(x) : x), 2: p[2].map(x => x.uri === uri ? this.dress(x) : x) } });
+    }).catch(() => { this.tries.set(uri, { next: Date.now() + pause, pause }); });
+  }
+  dress(x) {
+    const got = this.metas.get(x.uri), m = got || {}, w = x.wallet;
+    return { ...x, unread: !got, title: m.name || 'Door #' + x.n, creator: m.creator || (w ? w.slice(0, 6) + '…' + w.slice(-4) : 'Unknown creator'), story: m.description || '', artUrl: m.image || '', audioUrl: m.animation_url || '', world: m.world || null };
   }
   async loadChain() {
     const a = this.addr(); if (!a) return;
@@ -958,19 +1002,19 @@ class Component extends DCLogic {
         next[u] = Number(await c.nextDoor(u));
         const from = Math.max(1, next[u] - 300);
         out[u] = await Promise.all(Array.from({ length: next[u] - from }, (_, k) => from + k).map(async n => {
-          const id = await c.doorTokenId(u, n);
-          const [uri, owner, lp, d] = await Promise.all([c.tokenURI(id).catch(() => ''), c.ownerOf(id).catch(() => ''), c.listingPrice(id).catch(() => 0n), c.doors(id).catch(() => null)]);
-          const m = uri ? await this.readMeta(uri) : {};
-          const at = Array.isArray(m.attributes) ? m.attributes : [];
-          const cr = (at.find(x => x && x.trait_type === 'Creator') || {}).value;
-          const ca = d ? d.creator : '';
-          return { n, tokenId: id.toString(), title: m.name || 'Door #' + n, creator: cr || (ca ? ca.slice(0, 6) + '…' + ca.slice(-4) : 'Unknown creator'), wallet: ca, owner, story: m.description || '', artUrl: m.image || '', audioUrl: m.animation_url || '', priceWei: lp.toString(), price: lp > 0n ? E.formatEther(lp) : '', listed: lp > 0n, onchain: true };
+          const id = await c.doorTokenId(u, n), was = ((this.state.chainPages || {})[u] || []).find(x => x.n === n) || {}, or = (read, v) => read.catch(() => v);
+          const [uri, owner, lp, wallet] = await Promise.all([or(c.tokenURI(id), was.uri || ''), or(c.ownerOf(id), was.owner || ''), or(c.listingPrice(id), BigInt(was.priceWei || 0)), or(c.doors(id).then(d => d.creator), was.wallet || '')]);
+          return { n, tokenId: id.toString(), uri, wallet, owner, priceWei: lp.toString(), price: lp > 0n ? E.formatEther(lp) : '', listed: lp > 0n, onchain: true };
         }));
       }
+      const hs = this.hiddenSet(), due = [1, 2].flatMap(u => out[u].filter(x => x.uri && !hs.has(u + ':' + x.n) && !((this.tries.get(x.uri) || {}).next > Date.now())).map(x => x.uri)), fresh = due.filter(x => !this.tries.has(x));
+      const reads = new Map([...new Set(due)].map(x => [x, this.learn(x)]));
+      await Promise.race([Promise.all(fresh.map(x => reads.get(x))), new Promise(r => setTimeout(r, 2500))]);
       let earn = null;
       if (this.state.wallet) earn = await c.pendingWithdrawals(this.state.wallet).catch(() => null);
       if (seq !== this.loadSeq) return;
-      this.setState({ chainPages: out, chainNext: next, chainGen: gen, chainFee: fee.toString(), chainFeeEth: E.formatEther(fee), audit, chainState: 'ok', chainErr: '', earnWei: earn === null ? null : earn.toString(), earnEth: earn === null ? '' : E.formatEther(earn) });
+      for (const u of [1, 2]) out[u] = out[u].map(x => this.dress(x));
+      this.setState({ chainPages: out, chainNext: next, chainGen: gen, chainFee: fee.toString(), chainFeeEth: E.formatEther(fee), audit, chainState: 'ok', chainErr: '', earnWei: earn === null ? null : earn.toString(), earnEth: earn === null ? '' : E.formatEther(earn) }, () => this.openWanted());
     } catch (e) {
       if (seq !== this.loadSeq) return;
       this.setState({ chainState: 'err', chainErr: (e && (e.shortMessage || e.message)) || 'unknown error' });
@@ -1025,7 +1069,7 @@ class Component extends DCLogic {
       if (lp === 0n) throw F('This door is no longer listed for sale. Nothing was charged.');
       if (lp.toString() !== pg.priceWei) throw F('The owner just changed the price. The page has been refreshed; check the new price and try again. Nothing was charged.');
       return c.buy(pg.tokenId, { value: lp });
-    }, hash => this.setState({ tx: { kind: 'ok', msg: 'You collected Door #' + pg.n + ' · “' + pg.title + '”. 70% was credited to the seller, 15% to the owner of ' + par + ' and 15% to the Founder Vault.', hash } }));
+    }, hash => this.setState({ tx: { kind: 'ok', msg: 'You collected Door #' + pg.n + '. 70% was credited to the seller, 15% to the owner of ' + par + ' and 15% to the Founder Vault.', hash } }));
   }
   collectGenesis(u) {
     const F = m => Object.assign(new Error(m), { friendly: true });
@@ -1038,10 +1082,13 @@ class Component extends DCLogic {
       return c.buy(u, { value: lp });
     }, hash => this.setState({ tx: { kind: 'ok', msg: 'You collected Fire Rose · Genesis App ' + u + '/2. You now hold the root of this universe and receive the lineage royalty of Door #1.', hash } }));
   }
+  // The typed amount as plain digits, or '' when it isn't one. Never rounded and never guessed: 0,5 is half an ETH,
+  // but 1,500 could mean two very different prices, so it is asked for again.
+  ethText(v) { const s = String(v).trim(), t = /^0*[1-9]\d*,\d{3}$/.test(s) ? '' : s.replace(',', '.').replace(/\.$/, ''); return /^(\d{1,9}(\.\d{1,18})?|\.\d{1,18})$/.test(t) ? t : ''; }
   listDoor(pg) {
-    const val = parseFloat(this.state.listP);
-    if (!(val > 0)) { this.setState({ tx: { kind: 'err', msg: 'Enter a price above 0 ETH.', hash: '' } }); return; }
-    return this.sendTx((pg.listed ? 'Re-pricing' : 'Listing') + ' Door #' + pg.n, (c, E) => c.list(pg.tokenId, E.parseEther(String(val))), hash => this.setState({ listP: '', tx: { kind: 'ok', msg: 'Door #' + pg.n + ' is listed at ' + val + ' ETH.', hash } }));
+    const val = this.ethText(this.state.listP);
+    if (!(Number(val) > 0)) { this.setState({ tx: { kind: 'err', msg: 'Enter a price above 0 ETH, such as 0.5 or 1500, without thousands separators.', hash: '' } }); return; }
+    return this.sendTx((pg.listed ? 'Re-pricing' : 'Listing') + ' Door #' + pg.n, (c, E) => c.list(pg.tokenId, E.parseEther(val)), hash => this.setState({ listP: '', tx: { kind: 'ok', msg: 'Door #' + pg.n + ' is listed at ' + val + ' ETH.', hash } }));
   }
   unlistDoor(pg) { return this.sendTx('Unlisting Door #' + pg.n, c => c.unlist(pg.tokenId), hash => this.setState({ tx: { kind: 'ok', msg: 'Door #' + pg.n + ' is no longer for sale.', hash } })); }
   withdrawEarnings() { const amt = this.state.earnEth; return this.sendTx('Withdrawing ' + amt + ' ETH', c => c.withdraw(), hash => this.setState({ tx: { kind: 'ok', msg: amt + ' ETH was sent to your wallet.', hash } })); }
@@ -1157,7 +1204,7 @@ class Component extends DCLogic {
     };
   }
   atmRef = el => { if (el && !this.atmEl) { this.atmEl = el; import('./atmosphere.js').then(m => { this.stopAtm = m.startAtmosphere(el, { shootingStars: true, count: 35, embers: true }); }).catch(() => {}); } };
-  componentWillUnmount() { clearTimeout(this.drT); clearInterval(this.poll); document.removeEventListener('visibilitychange', this.onVis); this.stopAtm && this.stopAtm(); this.audio && this.audio.pause(); this.cardAudio && this.cardAudio.pause(); window.removeEventListener('keydown', this.onKey); clearTimeout(this.vt); try { document.documentElement.style.overflow = ''; } catch (e) {} }
+  componentWillUnmount() { clearTimeout(this.drT); clearInterval(this.poll); document.removeEventListener('visibilitychange', this.onVis); this.stopAtm && this.stopAtm(); this.audio && this.audio.pause(); this.cardAudio && this.cardAudio.pause(); window.removeEventListener('hashchange', this.onHash); window.removeEventListener('resize', this.onSize); window.removeEventListener('keydown', this.onKey); clearTimeout(this.vt); try { document.documentElement.style.overflow = ''; } catch (e) {} }
   async connectWallet() {
     const eth = window.ethereum;
     if (!eth) { window.lxfeWalletHelp(); return; }
@@ -1181,9 +1228,9 @@ class Component extends DCLogic {
     const isViewer = !!pg;
     const firstLight = !!((pg && (isExample || pg.n === 1)) || (isBuilder && openN === 1));
     const fmt = t => { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
-    const bp = (() => { const v = parseFloat(s.bPrice); return isNaN(v) || v < 0 ? 0.88 : v; })();
+    const bp = Number(this.ethText(s.bPrice)) || 0;
     let art = '', audio = '', cTitle = '', cBy = '', cPrice = '', cN = openN, collect = () => {}, collectTitle = 'Preview only', collectLabel = isExample ? 'EXAMPLE ONLY' : 'COLLECT THIS DOOR';
-    if (isBuilder) { art = s.bArtData || this.gw(s.bArtUrl); audio = s.bAudioSrc || this.gw(s.bAudioUrl); cTitle = s.bTitle || 'Your Inner NFT Title'; cBy = 'by ' + (s.bName || 'Your Name'); cPrice = fx(bp) + ' ETH'; }
+    if (isBuilder) { art = s.bArtData || this.gw(s.bArtUrl); audio = s.bAudioSrc || this.gw(s.bAudioUrl); cTitle = s.bTitle || 'Your Inner NFT Title'; cBy = 'by ' + (s.bName || 'Your Name'); cPrice = bp ? fx(bp) + ' ETH' : 'Not listed'; }
     if (pg) {
       art = pg.artData || this.gw(pg.artUrl); audio = pg.audioData || this.gw(pg.audioUrl) || this.sess[ed + '-' + pg.n] || ''; cTitle = pg.title; cBy = 'by ' + pg.creator; cPrice = pg.price + ' ETH'; cN = pg.n; collectTitle = isExample ? 'Example only' : 'Send a collect request';
       const sub = encodeURIComponent('Collect request: Door #' + pg.n + ' · ' + pg.title + ' · Genesis App ' + ed + '/2');
@@ -1209,12 +1256,13 @@ class Component extends DCLogic {
     const nextN = isExample ? openN : pg ? pg.n + 1 : 0, nextPg = pages.find(x => x.n === nextN), nextOpen = nextN === openN;
     const prog = audio ? Math.min(100, (Math.min(s.cT, 30) / Math.min(s.cD || 30, 30)) * 100) : 0;
     const upN = openN, eachB = holders / upN;
-    const fin = pg && !pg.sample && !pg.onchain ? 'mailto:' + email + '?subject=' + encodeURIComponent('Finalize on-chain: Door #' + pg.n + ' · ' + pg.title) + '&body=' + encodeURIComponent('Hi Maya,\n\nI published "' + pg.title + '" inside Door #' + pg.n + ' (Genesis App ' + ed + '/2) and would like to finalize the mint on-chain.\n\nCreator: ' + pg.creator + '\nPayout wallet: ' + pg.wallet + '\nPrice: ' + pg.price + ' ETH\nArtwork link: ' + (pg.artUrl || '(uploaded file)') + '\nAudio link: ' + (pg.audioUrl || '(uploaded file)') + (pg.sig ? '\nSignature: ' + pg.sig : '') + '\n\nThank you!') : '';
+    const fin = pg && !isExample && !pg.sample && !pg.onchain ? 'mailto:' + email + '?subject=' + encodeURIComponent('Finalize on-chain: Door #' + pg.n + ' · ' + pg.title) + '&body=' + encodeURIComponent('Hi Maya,\n\nI published "' + pg.title + '" inside Door #' + pg.n + ' (Genesis App ' + ed + '/2) and would like to finalize the mint on-chain.\n\nCreator: ' + pg.creator + '\nPayout wallet: ' + pg.wallet + '\nPrice: ' + pg.price + ' ETH\nArtwork link: ' + (pg.artUrl || '(uploaded file)') + '\nAudio link: ' + (pg.audioUrl || '(uploaded file)') + (pg.sig ? '\nSignature: ' + pg.sig : '') + '\n\nThank you!') : '';
     const A = this.addr();
     const mine = !!(pg && pg.onchain && s.wallet && pg.owner && pg.owner.toLowerCase() === s.wallet.toLowerCase());
     const ownerVals = { ownerOn: mine, listP: s.listP, setListP: e => this.setState({ listP: e.target.value }), doList: () => { if (pg && !s.txBusy) this.listDoor(pg); }, doUnlist: () => { if (pg && !s.txBusy) this.unlistDoor(pg); }, canUnlist: !!(mine && pg.listed), listLabel: s.txBusy ? 'CONFIRM IN METAMASK…' : pg && pg.listed ? 'UPDATE PRICE' : 'LIST FOR SALE', pgTokenHref: pg && pg.onchain ? 'https://etherscan.io/nft/' + A + '/' + pg.tokenId : '', pgOpenseaHref: pg && pg.onchain ? 'https://opensea.io/item/ethereum/' + A.toLowerCase() + '/' + pg.tokenId : '' };
     return {
-      ...ownerVals, pgReportHref: pg && pg.onchain ? this.reportHref(ed, pg) : '', collectLabel, vOpen: isBuilder || isViewer, isBuilder, isViewer, ovRef: this.ovRef, vAria: isBuilder ? 'Inner Door Sanctuary Builder' : isExample ? 'Example door page' : pg ? 'Door #' + pg.n + ' NFT page' : '',
+      ...ownerVals, pgReportHref: pg && pg.onchain ? this.reportHref(ed, pg) : '', pgLinkHref: pg && pg.onchain ? this.doorHash(ed, pg.n) : '', pgLinkLabel: s.linkCopied ? 'Link copied' : 'Copy link to this door',
+      copyLink: e => { e.preventDefault(); const u = 'https://lxfe.io/doors' + this.doorHash(ed, pg.n), done = () => this.setState({ linkCopied: true }); try { navigator.clipboard.writeText(u).then(done, () => window.prompt('Copy this link', u)); } catch (x) { window.prompt('Copy this link', u); } }, collectLabel, vOpen: isBuilder || isViewer, isBuilder, isViewer, ovRef: this.ovRef, vAria: isBuilder ? 'Inner Door Sanctuary Builder' : isExample ? 'Example door page' : pg ? 'Door #' + pg.n + ' NFT page' : '',
       closeView: () => this.setView(null), flash: s.flash || '', crumbs,
       cardArtBg: url(art), cardNoArt: !art, voidArtBg: this.props.cosmicVoidArtUrl ? 'url(' + JSON.stringify(this.props.cosmicVoidArtUrl) + ')' : 'none', galaxyOn: firstLight, orbOn: !firstLight, cardArtPlaceholder: isBuilder && openN === 1 ? 'THE EGG HAS OPENED · ADD YOUR ARTWORK TO REPLACE' : firstLight ? 'THE EGG HAS OPENED · THE JOURNEY BEGINS' : isBuilder ? 'YOUR ARTWORK APPEARS HERE' : 'ARTWORK ARRIVES WITH THE CREATOR',
       cardBadge: isExample ? 'EXAMPLE • HOW YOUR DOOR PAGE LOOKS' : 'DOOR #' + cN + ' • NESTED INSIDE GENESIS', cardTitle: cTitle, cardBy: cBy, cardPrice: cPrice,
@@ -1223,10 +1271,10 @@ class Component extends DCLogic {
       cardCollect: collect, cardCollectTitle: collectTitle, cardCaption: isBuilder ? 'LIVE PREVIEW · UPDATES AS YOU BUILD' : pg ? 'DOOR #' + pg.n + ' · GENESIS APP ' + ed + '/2' : '',
       pgKicker: isExample ? 'EXAMPLE DOOR PAGE' : pg ? 'DOOR #' + pg.n + ' · NESTED INSIDE ' + parent(pg.n).toUpperCase() : '', pgStatus: isExample ? 'PREVIEW ONLY · NOT FOR SALE' : 'CLAIMED · LINEAGE ROYALTY ' + holders + '% UPSTREAM', pgSample: !!(pg && (pg.sample || isExample)),
       pgTitle: pg ? pg.title : '', pgCreator: pg ? pg.creator : '', pgInitial: pg ? ((pg.creator || '').trim().charAt(0).toUpperCase() || '✦') : '', pgWallet: pg && pg.wallet ? shortW(pg.wallet) : 'Wallet revealed at mint',
-      pgStory: pg ? (pg.story || 'The creator has not inscribed a story yet.') : '', pgPrice: pg ? (pg.onchain && !pg.listed ? 'Not listed' : pg.price + ' ETH') : '',
-      pgSplit: pg ? 'On every sale through LXFE.io: ' + you + '% to the seller (' + pg.creator + ' on the first sale) · ' + holders + '% to the owner of ' + parent(pg.n) + ', the door it lives inside · ' + vault + '% Founder Vault.' : '',
+      pgStory: pg ? (pg.story || (pg.unread ? 'The details of this door can’t be read here yet.' : 'The creator has not inscribed a story yet.')) : '', pgPrice: pg ? (pg.onchain && !pg.listed ? 'Not listed' : pg.price + ' ETH') : '',
+      pgSplit: pg ? 'On every sale through LXFE.io: ' + you + '% to the seller · ' + holders + '% to the owner of ' + parent(pg.n) + ', the door it lives inside · ' + vault + '% Founder Vault.' : '',
       pgFinalize: !!fin, pgFinalizeHref: fin, pgCanUnpublish: !!(pg && !pg.sample && !pg.onchain && pg.n === openN - 1), unpublish: () => pg && this.unpublish(pg.n),
-      pgNote: pg && pg.onchain ? 'Minted on Ethereum · Token #' + pg.tokenId + ' in the universe of Genesis Token #' + ed + ' · Owned by ' + shortW(pg.owner) + '. Collecting through LXFE.io credits the 70 / 15 / 15 split on-chain and each person withdraws their share. Sales on other marketplaces skip the split.' : isExample ? 'This is an example so you can see how a door page looks. Door #' + openN + ' is the real open door — build yours to take its place in the lineage.' : pg ? (pg.sig ? 'Signed by ' + shortW(pg.signer) + ' as proof of authorship. ' : pg.sample ? 'Sample page: the real creator\'s artwork, audio and story replace this when Door #' + pg.n + ' is minted. ' : 'Unsigned: published without a connected wallet. ') + 'Collect requests go to the Founder, who coordinates the on-chain transfer with the creator. No ETH is charged on this page.' : '',
+      pgNote: pg && pg.onchain ? 'Minted on Ethereum · Token #' + pg.tokenId + ' in the universe of Genesis Token #' + ed + ' · Owned by ' + shortW(pg.owner) + '. Collecting through LXFE.io credits the 70 / 15 / 15 split on-chain and each person withdraws their share. Sales on other marketplaces skip the split. Creators type their own name, and LXFE does not check it.' : isExample ? 'This is an example so you can see how a door page looks. Door #' + openN + ' is the real open door — build yours to take its place in the lineage.' : pg ? (pg.sig ? 'Signed by ' + shortW(pg.signer) + ' as proof of authorship. ' : pg.sample ? 'Sample page: the real creator\'s artwork, audio and story replace this when Door #' + pg.n + ' is minted. ' : 'Unsigned: published without a connected wallet. ') + 'Collect requests go to the Founder, who coordinates the on-chain transfer with the creator. No ETH is charged on this page.' : '',
       nextGo: () => this.goDoor(nextN), nextName: 'Door #' + nextN, nextAria: nextOpen ? 'Build your page inside Door #' + nextN : 'Enter Door #' + nextN,
       nextKicker: nextOpen ? 'OPEN NOW · CLAIM ' + this.feeText('').btn : nextPg ? 'CLAIMED · ' + nextPg.title.toUpperCase() : '',
       nextAction: nextOpen ? 'BUILD YOUR PAGE' : 'ENTER DOOR #' + nextN, nextBtnLabel: nextOpen ? 'BUILD INSIDE DOOR #' + nextN + ' →' : 'ENTER DOOR #' + nextN + ' ↓',
@@ -1242,8 +1290,9 @@ class Component extends DCLogic {
       artDragOver: e => { e.preventDefault(); if (!s.drag) this.setState({ drag: true }); }, artDragLeave: () => this.setState({ drag: false }), artDrop: e => { e.preventDefault(); this.setState({ drag: false }); this.readArt(e.dataTransfer && e.dataTransfer.files[0]); },
       dropBorder: s.drag ? '#f6e3ba' : 'rgba(212,175,55,.55)', dropBg: s.drag ? 'rgba(212,175,55,.12)' : 'rgba(10,4,20,.4)',
       artDropLabel: s.bArtName ? s.bArtName + ' · click to replace' : 'Drag & drop your artwork, or click to choose',
+      audioChosen: !!s.bAudioName, audioRemove: () => { this.stopCard(); this.setState({ bAudioSrc: '', bAudioName: '', bAudioData: '', bAudioPersist: false, bErr: '' }); },
       audioDropLabel: s.bAudioName ? s.bAudioName + ' · click to replace' : 'Choose your .mp3 or .wav (30 seconds)',
-      audioHint: s.bAudioName ? (s.bAudioPersist ? 'Saved with your page.' : 'Plays in this preview. Add a URL / IPFS link too so it stays with the published page.') : 'The preview plays the first 30 seconds.',
+      audioHint: s.bAudioName ? (s.bAudioPersist && !this.addr() ? 'Saved with your page.' : 'Plays in this preview. Add its IPFS link too so it stays with your door.') : 'The preview plays the first 30 seconds.',
       bRows: [
         { k: 'Creator · you (' + you + '%)', v: fx(bp * you / 100) + ' ETH', sw: 'linear-gradient(135deg,#e8698a,#b3192f)' },
         { k: 'Upstream · owner of ' + parent(openN) + ' (' + holders + '%)', v: fx(bp * holders / 100) + ' ETH', sw: 'linear-gradient(135deg,#5fae8f,#2f6b57)' },
@@ -1254,6 +1303,20 @@ class Component extends DCLogic {
       publishNote: this.addr() && s.chainState === 'wrong' ? 'Minting turns on once the SovereignDoors v2 contract address is set. Claiming will cost 0.04 ETH plus gas (contract default): 85% to the owner of ' + parent(openN) + ' and 15% to the Founder Vault.' : this.addr() ? 'Mints Door #' + openN + ' on Ethereum to the wallet that signs' + (wallet ? ' (' + shortW(wallet) + ')' : ' (connect your wallet first)') + '. Claiming costs ' + this.feeText(parent(openN)).note + '. When a collector buys your door through LXFE.io you receive 70%, and you can re-list or change its price any time. Artwork and audio must be IPFS links, so their provenance is permanent.' : 'Publishing saves your page into Door #' + openN + ' on this device' + (wallet ? ' and asks your wallet to sign it as proof of authorship (free, no gas)' : '') + '. On-chain minting and payment are finalized with the Founder once the Door contract is live. No ETH is charged here.',
     };
   }
+  withWorld(v, pages) {
+    const s = this.state, view = s.view, pg = view && view.kind === 'page' ? pages.find(x => x.n === view.n) : null, w = pg && pg.world, L = window.LxfeWorlds;
+    const draft = v.isBuilder && this.addr() ? L.read({ properties: { world: L.draft({ ...(s.bw || {}), page: '' }, true).data } }) : null;
+    let preview = null;
+    if (draft) {
+      const n = this.openFor(s.ed), none = () => {};
+      const pv = { ...v, pgTitle: v.cardTitle, pgCreator: s.bName || 'Your Name', pgPrice: v.cardPrice, collectLabel: v.cardPrice === 'Not listed' ? 'NOT LISTED FOR SALE' : 'COLLECT · ' + v.cardPrice, cardCollect: none, nextBtnLabel: 'BUILD INSIDE DOOR #' + (n + 1) + ' →', nextGo: none, ownerOn: false, pgSplit: '', pgNote: '', preview: true };
+      preview = L.frame(React, L.view(React, pv, { n, story: s.bStory, artUrl: s.bArtData || (s.bArtUrl || '').trim(), audioUrl: s.bAudioSrc || s.bAudioUrl }, { ...draft, page: (s.bw.page || '').trim() ? 'preview' : '' }, u => this.gw(u), false, none));
+    }
+    const narrow = window.innerWidth < 820;
+    return { ...v, viewPad: w ? '22px' : '90px', classic: !w, classicViewer: v.isViewer && !w, classicCard: !preview, cardCaption: preview && narrow ? '' : v.cardCaption, worldPreview: narrow ? null : preview,
+      worldForm: v.isBuilder && this.addr() ? L.form(React, s.bw || {}, k => this.setState({ bw: { ...(this.state.bw || {}), ...k } }), narrow ? preview : null) : null,
+      worldEl: w ? React.createElement(React.Fragment, { key: s.ed + '-' + pg.n }, L.view(React, v, pg, w, u => this.gw(u), !!s.inWorld, on => this.setState({ inWorld: on }))) : null };
+  }
   renderVals() {
     const { ch, ed, price, wallet, extra } = this.state;
     const R = React.createElement;
@@ -1262,7 +1325,7 @@ class Component extends DCLogic {
     const fx = v => (Math.round(v * 10000) / 10000).toString();
     // Escaped for CSS, so any picture address stays one address (uploads contain a semicolon).
     const url = u => u ? 'url("' + String(u).replace(/["'\\();\n\r\f]/g, ch => '\\' + ch.charCodeAt(0).toString(16) + ' ') + '")' : 'none';
-    const p = Math.max(0, parseFloat(price) || 0);
+    const p = Number(this.ethText(price)) || 0;
     const pages = this.pagesFor(ed), openN = this.openFor(ed);
     const parent = n => n <= 1 ? 'Genesis App ' + ed + '/2' : 'Door #' + (n - 1);
     const shortW = a => a ? a.slice(0, 6) + '…' + a.slice(-4) : '';
@@ -1281,7 +1344,8 @@ class Component extends DCLogic {
       const nm = i === 0 ? 'Outer Genesis Door' : 'Door #' + dn;
       const kicker = st === 'genesis' ? 'GENESIS ' + ed + '/2 · ROOT TOKEN #' + ed : st === 'claimed' ? 'INSIDE ' + parent(dn).toUpperCase() + ' · CLAIMED' : st === 'open' ? (dn === 1 ? 'OPEN · BE THE FIRST TRAVELER' : 'OPEN NOW · CLAIM ' + this.feeText('').btn) : 'SPAWNS WHEN #' + (dn - 1) + ' IS CLAIMED';
       const action = st === 'genesis' ? 'OPEN THE SANCTUARY' : st === 'claimed' ? 'ENTER DOOR #' + dn + ' PAGE' : st === 'open' ? 'BUILD YOUR PAGE' : 'SEALED · ∞';
-      doors['d' + i] = { name: nm, kicker, action, aria: (i < open ? 'Close ' : st === 'claimed' ? 'Enter ' : st === 'open' ? 'Build your page inside ' : 'Open ') + nm, tf: i < open ? 'rotateY(112deg)' : 'rotateY(0deg)', pe: i === open || i === open - 1 ? 'auto' : 'none', click: () => {
+      const own = st === 'claimed' && pages.find(x => x.n === dn), face = own && i <= open + 1 ? window.LxfeWorlds.face(own.world, own.artUrl, () => this.setState({})) : '';
+      doors['d' + i] = { face: url(face || 'dragon-door.jpg'), name: nm, kicker, action, aria: (i < open ? 'Close ' : st === 'claimed' ? 'Enter ' : st === 'open' ? 'Build your page inside ' : 'Open ') + nm, tf: i < open ? 'rotateY(112deg)' : 'rotateY(0deg)', pe: i === open || i === open - 1 ? 'auto' : 'none', click: () => {
         if (i < open) { this.setState({ open: i }); return; }
         if (st === 'sealed') return;
         if (st === 'open') { this.openBuilder(); return; }
@@ -1337,7 +1401,7 @@ class Component extends DCLogic {
       youL: 'Creator ' + you + '%', holdersL: 'Upstream Lineage ' + holders + '%', vaultL: 'Founder Vault ' + vault + '%',
       ledgerNote: '// one ' + fx(p) + ' ETH sale of Door #' + openN + ' · Genesis App ' + ed + '/2',
       sovereignty: 'If a collector purchases the ' + gp + ' Master Genesis App, your art remains untouched. Every creator inside the tunnel retains 100% immutable ownership of their inner NFT and their ' + you + '% payout forever. The Genesis transfer simply reroutes the upstream revenue seat, completely protecting your sovereign creation.',
-      ...this.overlayVals({ ed, pages, openN, parent, shortW, fx, url, you, holders, vault, email, wallet }),
+      ...this.withWorld(this.overlayVals({ ed, pages, openN, parent, shortW, fx, url, you, holders, vault, email, wallet }), pages),
       openN, openBuilder: () => this.openBuilder(), openExample: () => this.openExample(),
       connect: () => this.connectWallet(),
       walletLabel: wallet ? short : 'Connect Wallet', walletLabelLong: wallet ? 'Connected · ' + short : 'Connect wallet',
