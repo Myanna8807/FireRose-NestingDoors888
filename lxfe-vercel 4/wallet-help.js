@@ -3,7 +3,8 @@
 // reliable way to reach MetaMask from there, and the copied address works when that is blocked.
 window.lxfeWalletHelp = function () {
   if (document.getElementById('wallet-help')) return;
-  const phone = /iPhone|iPad|Android/i.test(navigator.userAgent);
+  // iPads describe themselves as a Mac, but no Mac has a touch screen.
+  const phone = /iPhone|iPad|Android/i.test(navigator.userAgent) || (/Mac/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
   const here = location.host + location.pathname;
   const el = (tag, css, text) => { const e = document.createElement(tag); e.style.cssText = css; if (text) e.textContent = text; return e; };
   const btn = 'display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:50px;padding:0 18px;border-radius:12px;font:700 15px Lato,sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer;';

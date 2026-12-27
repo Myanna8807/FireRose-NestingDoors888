@@ -32,6 +32,16 @@ https://etherscan.io/address/0x67eb3572b5039b7a32ed48c0e8beb434642e96c3
 
 Unaudited contract: get a professional audit before significant value flows through it.
 
+## Each person's own world (worlds.js)
+- In the door builder a creator picks a layout (Classic, Gallery, Story, Stage), three colors, up to 8 more IPFS
+  pictures and, if they want, their own web page or game. The builder shows it live.
+- The choices are saved in the door's own metadata under `properties.world`. The contract stores any metadata, so
+  nothing on-chain changed: same address, same splits, same buttons for claim, collect, list and withdraw.
+- A creator's own page loads only after the visitor presses "Enter this world", in an iframe with
+  `sandbox="allow-scripts"`. Never add `allow-same-origin` and never host creators' pages on lxfe.io.
+- A door's details are read from the token itself or from IPFS, nowhere else, and so is the art shown in the tunnel.
+- Every door has its own link: `/doors#genesis-1-door-2`. New doors store it as `external_url`.
+
 ## Sovereign Audit Log (doors.html → settings, "Transparency")
 - `sourceVerified`: turn on once the contract source is verified on Etherscan.
 - `auditUrl`: paste the link to a published audit report.
